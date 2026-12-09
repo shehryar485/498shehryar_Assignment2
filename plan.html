@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner | Shalimar Gardens Travel Guide</title>
+  <link rel="stylesheet" href="css/498style.css">
+</head>
+<body>
+
+  <header id="top">
+    <h1 class="site-title">Explore Pakistan: Shalimar Gardens</h1>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="visit.html">Visitor</a></li>
+        <li><a href="plan.html">Plan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="single-column">
+    <main class="full-main">
+      <h2>Plan Your Shalimar Gardens Trip</h2>
+      <p>
+        Complete the registration form below so our Explore Pakistan travel coordinators can prepare a custom itinerary and guide booking for your visit to Lahore.
+      </p>
+
+      <form action="plan.html" method="post">
+        <fieldset>
+          <legend>Traveller Details</legend>
+
+          <div class="form-group">
+            <label for="fullname">Full Name:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="e.g. Ayesha Khan" required autofocus>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="ayesha@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="mobile">Mobile Number (11 digits starting with 03):</label>
+            <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="Enter an 11-digit Pakistani mobile number starting with 03 (e.g., 03001234567)" placeholder="03001234567" required>
+          </div>
+
+          <div class="form-group">
+            <label for="departure">Departure City:</label>
+            <input type="text" id="departure" name="departure" list="cities" placeholder="Choose or type your city">
+            <datalist id="cities">
+              <option value="Lahore">
+              <option value="Islamabad">
+              <option value="Karachi">
+              <option value="Faisalabad">
+              <option value="Multan">
+              <option value="Peshawar">
+            </datalist>
+          </div>
+
+          <div class="form-group">
+            <label for="travellers">Number of Travellers (1 to 12):</label>
+            <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Trip Preferences</legend>
+
+          <div class="form-group">
+            <label for="arrival-date">Arrival Date:</label>
+            <input type="date" id="arrival-date" name="arrival_date" min="2026-12-04" required>
+          </div>
+
+          <div class="form-group">
+            <label for="arrival-time">Arrival Time:</label>
+            <input type="time" id="arrival-time" name="arrival_time">
+          </div>
+
+          <div class="form-group inline-options">
+            <label>Trip Type:</label>
+            <label for="type-solo"><input type="radio" id="type-solo" name="trip_type" value="solo" checked> Solo</label>
+            <label for="type-family"><input type="radio" id="type-family" name="trip_type" value="family"> Family</label>
+            <label for="type-friends"><input type="radio" id="type-friends" name="trip_type" value="friends"> Friends</label>
+          </div>
+
+          <div class="form-group">
+            <label for="transport">Preferred Transport:</label>
+            <select id="transport" name="transport">
+              <optgroup label="By Road">
+                <option value="private_car" selected>Private Car / Ride-Hail</option>
+                <option value="orange_metro">Lahore Orange Line Metro</option>
+                <option value="intercity_bus">Motorway Luxury Bus</option>
+              </optgroup>
+              <optgroup label="By Air or Rail">
+                <option value="domestic_flight">Domestic Flight to Lahore</option>
+                <option value="express_train">Pakistan Railways Express Train</option>
+              </optgroup>
+            </select>
+          </div>
+
+          <div class="form-group inline-options">
+            <label>Preferred Activities:</label>
+            <label for="act-photo"><input type="checkbox" id="act-photo" name="activities" value="photography"> Heritage Photography</label>
+            <label for="act-history"><input type="checkbox" id="act-history" name="activities" value="history_walk"> Guided History Walk</label>
+            <label for="act-food"><input type="checkbox" id="act-food" name="activities" value="food_tour"> Lahori Food Tour</label>
+            <label for="act-sketch"><input type="checkbox" id="act-sketch" name="activities" value="architecture_sketch"> Mughal Architecture Sketching</label>
+          </div>
+
+          <div class="form-group">
+            <label for="budget">Budget per Person (PKR 5,000 &ndash; 100,000):</label>
+            <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000">
+          </div>
+
+          <div class="form-group">
+            <label for="requests">Special Requests (Max 250 characters):</label>
+            <textarea id="requests" name="special_requests" rows="4" cols="45" maxlength="250" placeholder="Mention wheelchair access, Urdu/English guide preference, or dietary needs..."></textarea>
+          </div>
+
+          <div class="form-group inline-options">
+            <label for="agree">
+              <input type="checkbox" id="agree" name="agreement" value="yes" required>
+              I agree to be contacted by Explore Pakistan regarding my trip plan.
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="form-buttons">
+          <button type="submit">Send Plan</button>
+          <button type="reset">Clear</button>
+        </div>
+      </form>
+
+      <a class="back-to-top" href="#top">&#8593; Back to top</a>
+    </main>
+  </div>
+
+  <footer>
+    <address>
+      Explore Pakistan Travel Desk &bull; Email: <a href="mailto:info@explorepakistan.pk">info@explorepakistan.pk</a>
+    </address>
+    <p>Image Credits: Custom heritage illustrations &amp; open-license garden visuals sourced via Unsplash / Pixabay guidelines.</p>
+    <p id="specificity-note" class="specificity-demo">&copy; 2026 Explore Pakistan. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
